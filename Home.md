@@ -4,3 +4,5 @@ The wiki is the main hub of documentation for developers/contributors of the Lib
 
 # Questions?
 Come talk to us on [Github Discussions](https://github.com/BillyMerchan/Libre/discussions/19).
+
+# 🚧UNDER CONSTRUCTION SUPER SORRY!!!🚧 #
