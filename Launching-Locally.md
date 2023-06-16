@@ -5,4 +5,5 @@ To locally launch Libre on your personal machine, ensure both the repository and
 in your local terminal. After all the desired assets are installed and the project is fully built you can access the running server from your web browser by navigating to the following localhost ports:
 
 Frontend: `localhost:3000`
+
 MongoDB: `localhost:5000`
