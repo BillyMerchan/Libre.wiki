@@ -9,5 +9,3 @@ Libre was made with the intention of allowing students to reserve study rooms in
 
 # Questions?
 Come talk to us on [Github Discussions](https://github.com/BillyMerchan/Libre/discussions/19).
-
-# 🚧UNDER CONSTRUCTION!!!🚧 #
